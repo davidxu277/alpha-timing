@@ -1,59 +1,59 @@
 {
   "since": "2026-08-18",
-  "through": "2026-12-03",
-  "days": 76,
+  "through": "2026-12-04",
+  "days": 77,
   "chain_valid": true,
-  "tip_hash": "06aa3e502bc61d48e1ed0860e3a300b1d9add06408936ef0a08305bfef67063d",
-  "updated_at": "2026-12-04 04:40 UTC",
+  "tip_hash": "cc36b09613a40d18cbf4360a5ce8f0d8eee614bde4f5b69acd257b23560f061d",
+  "updated_at": "2026-12-05 03:45 UTC",
   "paper": {
     "SPY": {
-      "nav": 1.060256,
-      "return_pct": 6.03,
-      "buyhold_return_pct": -3.45,
-      "ma_return_pct": -4.07,
-      "vs_buyhold_pp": 9.48
+      "nav": 1.060421,
+      "return_pct": 6.04,
+      "buyhold_return_pct": -4.9,
+      "ma_return_pct": -4.06,
+      "vs_buyhold_pp": 10.94
     },
     "QQQ": {
-      "nav": 0.978358,
-      "return_pct": -2.16,
-      "buyhold_return_pct": -6.22,
-      "ma_return_pct": -3.24,
-      "vs_buyhold_pp": 4.06
+      "nav": 0.97851,
+      "return_pct": -2.15,
+      "buyhold_return_pct": -8.7,
+      "ma_return_pct": -3.22,
+      "vs_buyhold_pp": 6.55
     },
     "AAPL": {
-      "nav": 1.072147,
-      "return_pct": 7.21,
-      "buyhold_return_pct": 11.96,
-      "ma_return_pct": 10.02,
-      "vs_buyhold_pp": -4.74
+      "nav": 1.069145,
+      "return_pct": 6.91,
+      "buyhold_return_pct": 11.65,
+      "ma_return_pct": 9.71,
+      "vs_buyhold_pp": -4.73
     },
     "NVDA": {
-      "nav": 0.786649,
-      "return_pct": -21.34,
-      "buyhold_return_pct": -31.26,
-      "ma_return_pct": -6.51,
-      "vs_buyhold_pp": 9.93
+      "nav": 0.775559,
+      "return_pct": -22.44,
+      "buyhold_return_pct": -36.63,
+      "ma_return_pct": -6.49,
+      "vs_buyhold_pp": 14.19
     },
     "MSFT": {
-      "nav": 1.036527,
-      "return_pct": 3.65,
-      "buyhold_return_pct": -2.67,
-      "ma_return_pct": 2.66,
-      "vs_buyhold_pp": 6.32
+      "nav": 0.999997,
+      "return_pct": -0.0,
+      "buyhold_return_pct": -6.23,
+      "ma_return_pct": 2.68,
+      "vs_buyhold_pp": 6.23
     },
     "GOOGL": {
-      "nav": 1.037575,
-      "return_pct": 3.76,
-      "buyhold_return_pct": -15.19,
-      "ma_return_pct": -1.38,
-      "vs_buyhold_pp": 18.95
+      "nav": 1.025307,
+      "return_pct": 2.53,
+      "buyhold_return_pct": -17.03,
+      "ma_return_pct": -1.37,
+      "vs_buyhold_pp": 19.56
     },
     "portfolio": {
-      "nav": 0.994155,
-      "return_pct": -0.58,
-      "buyhold_return_pct": -7.64,
-      "ma_return_pct": -0.18,
-      "vs_buyhold_pp": 7.06
+      "nav": 0.983607,
+      "return_pct": -1.64,
+      "buyhold_return_pct": -10.42,
+      "ma_return_pct": -0.22,
+      "vs_buyhold_pp": 8.78
     }
   },
   "note": "Forward paper record \u2014 positions logged before the outcome, never edited. Research only; not investment advice."

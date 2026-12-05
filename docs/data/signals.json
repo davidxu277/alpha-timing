@@ -1,28 +1,22 @@
 {
-  "updated_at": "2026-12-04 11:11 UTC",
+  "updated_at": "2026-12-05 03:44 UTC",
   "note": "Signals update once per trading day; the model is daily-close. Research only \u2014 not investment advice.",
   "tickers": {
     "SPY": {
       "label": "S&P 500 (SPY)",
       "regime": "Sideways",
-      "regime_conf": 0.869,
-      "price": 739.18,
-      "change_1d": 0.0004,
-      "yhat_5d": -0.0019,
+      "regime_conf": 0.923,
+      "price": 728.08,
+      "change_1d": -0.015,
+      "yhat_5d": 0.0008,
       "position": 0.0,
       "prev_position": 0.0,
-      "vol_annual": 0.315,
-      "vol_cap": 0.794,
+      "vol_annual": 0.278,
+      "vol_cap": 0.9,
       "advice": "HOLD",
-      "advice_reason": "Sideways regime \u2014 signal (-0.19%) below the entry line; stay in cash.",
-      "as_of": "2026-12-03",
+      "advice_reason": "Sideways regime \u2014 signal (+0.08%) below the entry line; stay in cash.",
+      "as_of": "2026-12-04",
       "history": [
-        {
-          "date": "2026-06-15",
-          "price": 751.03,
-          "regime": "Bull",
-          "position": 1.0
-        },
         {
           "date": "2026-06-16",
           "price": 746.55,
@@ -736,30 +730,30 @@
           "price": 739.18,
           "regime": "Sideways",
           "position": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 728.08,
+          "regime": "Sideways",
+          "position": 0.0
         }
       ]
     },
     "QQQ": {
       "label": "Nasdaq-100 (QQQ)",
-      "regime": "Sideways",
-      "regime_conf": 0.511,
-      "price": 672.16,
-      "change_1d": 0.0089,
-      "yhat_5d": -0.0093,
+      "regime": "Crisis",
+      "regime_conf": 0.39,
+      "price": 654.41,
+      "change_1d": -0.0264,
+      "yhat_5d": -0.0083,
       "position": 0.0,
       "prev_position": 0.0,
-      "vol_annual": 0.481,
-      "vol_cap": 0.519,
+      "vol_annual": 0.43,
+      "vol_cap": 0.581,
       "advice": "HOLD",
-      "advice_reason": "Sideways regime \u2014 signal (-0.93%) below the entry line; stay in cash.",
-      "as_of": "2026-12-03",
+      "advice_reason": "Crisis regime \u2014 signal (-0.83%) below the entry line; stay in cash.",
+      "as_of": "2026-12-04",
       "history": [
-        {
-          "date": "2026-06-15",
-          "price": 742.41,
-          "regime": "Bull",
-          "position": 0.89
-        },
         {
           "date": "2026-06-16",
           "price": 728.3,
@@ -1473,30 +1467,30 @@
           "price": 672.16,
           "regime": "Sideways",
           "position": 0.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 654.41,
+          "regime": "Crisis",
+          "position": 0.0
         }
       ]
     },
     "AAPL": {
       "label": "Apple",
-      "regime": "Sideways",
-      "regime_conf": 0.976,
-      "price": 346.85,
-      "change_1d": -0.0117,
-      "yhat_5d": 0.0042,
+      "regime": "Bull",
+      "regime_conf": 0.662,
+      "price": 345.87,
+      "change_1d": -0.0028,
+      "yhat_5d": 0.0012,
       "position": 1.0,
-      "prev_position": 0.935,
-      "vol_annual": 0.196,
+      "prev_position": 1.0,
+      "vol_annual": 0.188,
       "vol_cap": 1.0,
-      "advice": "BUY",
-      "advice_reason": "Sideways regime \u2014 falling volatility lets the position size up.",
-      "as_of": "2026-12-03",
+      "advice": "HOLD",
+      "advice_reason": "Bull regime \u2014 forecast +0.12%; stay invested at target exposure.",
+      "as_of": "2026-12-04",
       "history": [
-        {
-          "date": "2026-06-15",
-          "price": 295.94,
-          "regime": "Sideways",
-          "position": 1.0
-        },
         {
           "date": "2026-06-16",
           "price": 298.76,
@@ -2210,30 +2204,30 @@
           "price": 346.85,
           "regime": "Sideways",
           "position": 1.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 345.87,
+          "regime": "Bull",
+          "position": 1.0
         }
       ]
     },
     "NVDA": {
       "label": "NVIDIA",
       "regime": "Bear",
-      "regime_conf": 0.765,
-      "price": 150.57,
-      "change_1d": -0.0076,
-      "yhat_5d": 0.0022,
-      "position": 0.181,
+      "regime_conf": 0.827,
+      "price": 138.81,
+      "change_1d": -0.0781,
+      "yhat_5d": -0.0104,
+      "position": 0.0,
       "prev_position": 0.181,
-      "vol_annual": 1.383,
-      "vol_cap": 0.181,
-      "advice": "HOLD",
-      "advice_reason": "Bear regime \u2014 forecast +0.22%; stay invested at target exposure.",
-      "as_of": "2026-12-03",
+      "vol_annual": 1.373,
+      "vol_cap": 0.182,
+      "advice": "SELL",
+      "advice_reason": "Bear regime \u2014 forecast fell below the exit line; step to cash.",
+      "as_of": "2026-12-04",
       "history": [
-        {
-          "date": "2026-06-15",
-          "price": 211.87,
-          "regime": "Crisis",
-          "position": 0.0
-        },
         {
           "date": "2026-06-16",
           "price": 206.85,
@@ -2947,30 +2941,30 @@
           "price": 150.57,
           "regime": "Bear",
           "position": 0.181
+        },
+        {
+          "date": "2026-12-04",
+          "price": 138.81,
+          "regime": "Bear",
+          "position": 0.0
         }
       ]
     },
     "MSFT": {
       "label": "Microsoft",
       "regime": "Bear",
-      "regime_conf": 0.983,
-      "price": 467.11,
-      "change_1d": -0.0198,
-      "yhat_5d": 0.003,
-      "position": 0.963,
-      "prev_position": 0.678,
-      "vol_annual": 0.26,
-      "vol_cap": 0.963,
-      "advice": "BUY",
-      "advice_reason": "Bear regime \u2014 falling volatility lets the position size up.",
-      "as_of": "2026-12-03",
+      "regime_conf": 0.954,
+      "price": 450.0,
+      "change_1d": -0.0366,
+      "yhat_5d": 0.0035,
+      "position": 0.958,
+      "prev_position": 0.963,
+      "vol_annual": 0.261,
+      "vol_cap": 0.958,
+      "advice": "HOLD",
+      "advice_reason": "Bear regime \u2014 forecast +0.35%; stay invested at target exposure.",
+      "as_of": "2026-12-04",
       "history": [
-        {
-          "date": "2026-06-15",
-          "price": 398.24,
-          "regime": "Bear",
-          "position": 0.684
-        },
         {
           "date": "2026-06-16",
           "price": 392.33,
@@ -3684,30 +3678,30 @@
           "price": 467.11,
           "regime": "Bear",
           "position": 0.963
+        },
+        {
+          "date": "2026-12-04",
+          "price": 450.0,
+          "regime": "Bear",
+          "position": 0.958
         }
       ]
     },
     "GOOGL": {
       "label": "Alphabet",
       "regime": "Crisis",
-      "regime_conf": 0.899,
-      "price": 291.71,
-      "change_1d": 0.0003,
-      "yhat_5d": 0.0028,
-      "position": 0.536,
-      "prev_position": 0.522,
-      "vol_annual": 0.467,
+      "regime_conf": 0.904,
+      "price": 285.39,
+      "change_1d": -0.0217,
+      "yhat_5d": -0.002,
+      "position": 0.0,
+      "prev_position": 0.536,
+      "vol_annual": 0.466,
       "vol_cap": 0.536,
-      "advice": "HOLD",
-      "advice_reason": "Crisis regime \u2014 forecast +0.28%; stay invested at target exposure.",
-      "as_of": "2026-12-03",
+      "advice": "SELL",
+      "advice_reason": "Crisis regime \u2014 forecast fell below the exit line; step to cash.",
+      "as_of": "2026-12-04",
       "history": [
-        {
-          "date": "2026-06-15",
-          "price": 369.11,
-          "regime": "Bear",
-          "position": 0.894
-        },
         {
           "date": "2026-06-16",
           "price": 373.01,
@@ -4421,6 +4415,12 @@
           "price": 291.71,
           "regime": "Crisis",
           "position": 0.536
+        },
+        {
+          "date": "2026-12-04",
+          "price": 285.39,
+          "regime": "Crisis",
+          "position": 0.0
         }
       ]
     }
