@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-08 14:44 UTC",
+  "updated_at": "2026-12-09 06:58 UTC",
   "note": "Signals update once per trading day; the model is daily-close. Research only \u2014 not investment advice.",
   "tickers": {
     "SPY": {
       "label": "S&P 500 (SPY)",
       "regime": "Sideways",
-      "regime_conf": 0.913,
-      "price": 724.3,
-      "change_1d": 0.0044,
+      "regime_conf": 0.912,
+      "price": 724.36,
+      "change_1d": 0.0045,
       "yhat_5d": 0.0035,
       "position": 0.943,
       "prev_position": 0.0,
@@ -733,7 +733,7 @@
         },
         {
           "date": "2026-12-08",
-          "price": 724.3,
+          "price": 724.36,
           "regime": "Sideways",
           "position": 0.943
         }
@@ -743,7 +743,7 @@
       "label": "Nasdaq-100 (QQQ)",
       "regime": "Crisis",
       "regime_conf": 0.457,
-      "price": 649.69,
+      "price": 649.73,
       "change_1d": 0.0086,
       "yhat_5d": -0.0016,
       "position": 0.0,
@@ -1470,7 +1470,7 @@
         },
         {
           "date": "2026-12-08",
-          "price": 649.69,
+          "price": 649.73,
           "regime": "Crisis",
           "position": 0.0
         }
@@ -1479,16 +1479,16 @@
     "AAPL": {
       "label": "Apple",
       "regime": "Bull",
-      "regime_conf": 0.927,
-      "price": 352.32,
-      "change_1d": 0.0082,
-      "yhat_5d": 0.0029,
+      "regime_conf": 0.947,
+      "price": 354.05,
+      "change_1d": 0.0131,
+      "yhat_5d": 0.0032,
       "position": 1.0,
       "prev_position": 1.0,
-      "vol_annual": 0.172,
+      "vol_annual": 0.175,
       "vol_cap": 1.0,
       "advice": "HOLD",
-      "advice_reason": "Bull regime \u2014 forecast +0.29%; stay invested at target exposure.",
+      "advice_reason": "Bull regime \u2014 forecast +0.32%; stay invested at target exposure.",
       "as_of": "2026-12-08",
       "history": [
         {
@@ -2207,7 +2207,7 @@
         },
         {
           "date": "2026-12-08",
-          "price": 352.32,
+          "price": 354.05,
           "regime": "Bull",
           "position": 1.0
         }
@@ -2216,16 +2216,16 @@
     "NVDA": {
       "label": "NVIDIA",
       "regime": "Bear",
-      "regime_conf": 0.863,
-      "price": 131.52,
-      "change_1d": 0.005,
-      "yhat_5d": 0.0004,
+      "regime_conf": 0.869,
+      "price": 129.86,
+      "change_1d": -0.0077,
+      "yhat_5d": 0.0217,
       "position": 0.182,
       "prev_position": 0.182,
-      "vol_annual": 1.372,
+      "vol_annual": 1.371,
       "vol_cap": 0.182,
       "advice": "HOLD",
-      "advice_reason": "Bear regime \u2014 forecast +0.04%; stay invested at target exposure.",
+      "advice_reason": "Bear regime \u2014 forecast +2.17%; stay invested at target exposure.",
       "as_of": "2026-12-08",
       "history": [
         {
@@ -2944,7 +2944,7 @@
         },
         {
           "date": "2026-12-08",
-          "price": 131.52,
+          "price": 129.86,
           "regime": "Bear",
           "position": 0.182
         }
@@ -2953,16 +2953,16 @@
     "MSFT": {
       "label": "Microsoft",
       "regime": "Bear",
-      "regime_conf": 0.982,
-      "price": 473.01,
-      "change_1d": 0.0315,
-      "yhat_5d": 0.0013,
-      "position": 0.876,
+      "regime_conf": 0.981,
+      "price": 476.88,
+      "change_1d": 0.0399,
+      "yhat_5d": -0.0011,
+      "position": 0.0,
       "prev_position": 0.898,
-      "vol_annual": 0.285,
-      "vol_cap": 0.876,
-      "advice": "HOLD",
-      "advice_reason": "Bear regime \u2014 forecast +0.13%; stay invested at target exposure.",
+      "vol_annual": 0.301,
+      "vol_cap": 0.829,
+      "advice": "SELL",
+      "advice_reason": "Bear regime \u2014 forecast fell below the exit line; step to cash.",
       "as_of": "2026-12-08",
       "history": [
         {
@@ -3681,25 +3681,25 @@
         },
         {
           "date": "2026-12-08",
-          "price": 473.01,
+          "price": 476.88,
           "regime": "Bear",
-          "position": 0.876
+          "position": 0.0
         }
       ]
     },
     "GOOGL": {
       "label": "Alphabet",
       "regime": "Crisis",
-      "regime_conf": 0.915,
-      "price": 288.41,
-      "change_1d": 0.0023,
-      "yhat_5d": 0.0036,
-      "position": 0.538,
+      "regime_conf": 0.909,
+      "price": 284.55,
+      "change_1d": -0.0111,
+      "yhat_5d": 0.0032,
+      "position": 0.536,
       "prev_position": 0.536,
-      "vol_annual": 0.465,
-      "vol_cap": 0.538,
+      "vol_annual": 0.467,
+      "vol_cap": 0.536,
       "advice": "HOLD",
-      "advice_reason": "Crisis regime \u2014 forecast +0.36%; stay invested at target exposure.",
+      "advice_reason": "Crisis regime \u2014 forecast +0.32%; stay invested at target exposure.",
       "as_of": "2026-12-08",
       "history": [
         {
@@ -4418,9 +4418,9 @@
         },
         {
           "date": "2026-12-08",
-          "price": 288.41,
+          "price": 284.55,
           "regime": "Crisis",
-          "position": 0.538
+          "position": 0.536
         }
       ]
     }
