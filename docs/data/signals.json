@@ -1,765 +1,759 @@
 {
-  "updated_at": "2026-12-19 01:31 UTC",
+  "updated_at": "2026-12-19 09:31 UTC",
   "note": "Signals update once per trading day; the model is daily-close. Research only \u2014 not investment advice.",
   "tickers": {
     "SPY": {
       "label": "S&P 500 (SPY)",
       "regime": "Sideways",
-      "regime_conf": 0.778,
-      "price": 719.14,
-      "change_1d": 0.033,
-      "yhat_5d": -0.0048,
-      "position": 0.0,
+      "regime_conf": 0.792,
+      "price": 727.39,
+      "change_1d": 0.0148,
+      "yhat_5d": 0.0059,
+      "position": 0.83,
       "prev_position": 0.0,
-      "vol_annual": 0.305,
-      "vol_cap": 0.819,
-      "advice": "HOLD",
-      "advice_reason": "Sideways regime \u2014 signal (-0.48%) below the entry line; stay in cash.",
-      "as_of": "2026-12-17",
+      "vol_annual": 0.301,
+      "vol_cap": 0.83,
+      "advice": "BUY",
+      "advice_reason": "Sideways regime \u2014 5-day forecast (+0.59%) cleared the entry line; enter.",
+      "as_of": "2026-12-18",
       "history": [
         {
-          "date": "2026-06-30",
-          "price": 744.92,
-          "regime": "Sideways",
-          "position": 1.0
-        },
-        {
           "date": "2026-07-01",
-          "price": 743.91,
+          "price": 741.5,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-07-02",
-          "price": 742.94,
+          "price": 740.52,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-07-06",
-          "price": 749.42,
+          "price": 746.98,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-07-07",
-          "price": 745.86,
+          "price": 743.43,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-07-08",
-          "price": 743.55,
+          "price": 741.14,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-07-09",
-          "price": 749.85,
+          "price": 747.41,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-07-10",
-          "price": 753.08,
+          "price": 750.63,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-07-13",
-          "price": 747.31,
+          "price": 744.89,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-07-14",
-          "price": 749.97,
+          "price": 747.53,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-07-15",
-          "price": 752.94,
+          "price": 750.49,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-07-16",
-          "price": 748.86,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-07-17",
-          "price": 741.45,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-07-20",
-          "price": 740.25,
-          "regime": "Sideways",
-          "position": 1.0
-        },
-        {
-          "date": "2026-07-21",
           "price": 746.43,
           "regime": "Bull",
           "position": 1.0
         },
         {
+          "date": "2026-07-17",
+          "price": 739.04,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-07-20",
+          "price": 737.85,
+          "regime": "Sideways",
+          "position": 1.0
+        },
+        {
+          "date": "2026-07-21",
+          "price": 744.0,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
           "date": "2026-07-22",
-          "price": 745.56,
+          "price": 743.14,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-07-23",
-          "price": 736.35,
+          "price": 733.96,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-07-24",
-          "price": 737.1,
+          "price": 734.7,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-07-27",
-          "price": 737.26,
+          "price": 734.86,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-07-28",
-          "price": 739.02,
+          "price": 736.62,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-07-29",
-          "price": 727.65,
+          "price": 725.29,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-07-30",
-          "price": 739.85,
+          "price": 737.45,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-07-31",
-          "price": 745.18,
+          "price": 742.76,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-03",
-          "price": 755.79,
+          "price": 753.34,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-04",
-          "price": 769.42,
+          "price": 766.92,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-05",
-          "price": 767.88,
+          "price": 765.39,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-06",
-          "price": 766.66,
+          "price": 764.16,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-07",
-          "price": 771.34,
+          "price": 768.84,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-10",
-          "price": 771.12,
+          "price": 768.61,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-11",
-          "price": 768.65,
+          "price": 766.15,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-12",
-          "price": 770.58,
+          "price": 768.07,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-13",
-          "price": 775.95,
+          "price": 773.43,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-14",
-          "price": 774.42,
+          "price": 771.9,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-17",
-          "price": 770.76,
+          "price": 768.25,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-18",
-          "price": 765.55,
+          "price": 763.06,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-19",
-          "price": 767.15,
+          "price": 764.66,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-20",
-          "price": 760.71,
+          "price": 758.24,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-21",
-          "price": 763.82,
+          "price": 761.34,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-24",
-          "price": 761.58,
+          "price": 759.1,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-25",
-          "price": 764.01,
+          "price": 761.53,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-26",
-          "price": 764.18,
+          "price": 761.7,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-27",
-          "price": 769.19,
+          "price": 766.69,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-28",
-          "price": 767.44,
+          "price": 764.95,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-08-31",
-          "price": 765.15,
+          "price": 762.66,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-09-01",
-          "price": 759.89,
+          "price": 757.42,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-02",
-          "price": 763.26,
+          "price": 760.78,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-03",
-          "price": 771.25,
+          "price": 768.75,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-09-04",
-          "price": 768.28,
+          "price": 765.79,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-08",
-          "price": 764.06,
+          "price": 761.58,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-09",
-          "price": 760.51,
+          "price": 758.04,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-10",
-          "price": 755.95,
+          "price": 753.5,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-11",
-          "price": 762.4,
+          "price": 759.92,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-14",
-          "price": 759.0,
+          "price": 756.53,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-15",
-          "price": 755.51,
+          "price": 753.06,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-16",
-          "price": 752.18,
+          "price": 749.74,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-17",
-          "price": 760.71,
+          "price": 758.24,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-18",
-          "price": 761.69,
+          "price": 759.21,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-09-21",
-          "price": 773.5,
+          "price": 770.99,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-09-22",
-          "price": 773.38,
+          "price": 770.87,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-09-23",
-          "price": 767.81,
+          "price": 765.31,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-09-24",
-          "price": 767.18,
+          "price": 764.69,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-09-25",
-          "price": 771.35,
+          "price": 768.84,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-09-28",
-          "price": 765.61,
+          "price": 763.12,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-29",
-          "price": 764.2,
+          "price": 761.72,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-09-30",
-          "price": 762.63,
+          "price": 760.15,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-10-01",
-          "price": 763.99,
+          "price": 761.51,
           "regime": "Bull",
           "position": 1.0
         },
         {
           "date": "2026-10-02",
-          "price": 769.64,
+          "price": 767.14,
           "regime": "Sideways",
           "position": 1.0
         },
         {
           "date": "2026-10-05",
-          "price": 774.83,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-06",
-          "price": 779.09,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-07",
-          "price": 777.22,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-08",
-          "price": 773.93,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-09",
-          "price": 778.57,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-12",
-          "price": 778.1,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-13",
-          "price": 778.01,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-14",
-          "price": 769.6,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-15",
-          "price": 771.79,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-16",
-          "price": 763.25,
-          "regime": "Sideways",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-19",
-          "price": 766.48,
-          "regime": "Sideways",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-20",
-          "price": 769.05,
-          "regime": "Sideways",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-21",
-          "price": 773.09,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-22",
-          "price": 763.96,
-          "regime": "Sideways",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-23",
-          "price": 759.97,
-          "regime": "Sideways",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-26",
-          "price": 765.37,
-          "regime": "Sideways",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-27",
-          "price": 769.66,
-          "regime": "Bull",
-          "position": 1.0
-        },
-        {
-          "date": "2026-10-28",
           "price": 772.31,
           "regime": "Bull",
           "position": 1.0
         },
         {
+          "date": "2026-10-06",
+          "price": 776.56,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-07",
+          "price": 774.69,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-08",
+          "price": 771.41,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-09",
+          "price": 776.04,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-12",
+          "price": 775.57,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-13",
+          "price": 775.48,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-14",
+          "price": 767.1,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-15",
+          "price": 769.28,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-16",
+          "price": 760.77,
+          "regime": "Sideways",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-19",
+          "price": 763.99,
+          "regime": "Sideways",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-20",
+          "price": 766.55,
+          "regime": "Sideways",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-21",
+          "price": 770.58,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-22",
+          "price": 761.48,
+          "regime": "Sideways",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-23",
+          "price": 757.5,
+          "regime": "Sideways",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-26",
+          "price": 762.88,
+          "regime": "Sideways",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-27",
+          "price": 767.16,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
+          "date": "2026-10-28",
+          "price": 769.8,
+          "regime": "Bull",
+          "position": 1.0
+        },
+        {
           "date": "2026-10-29",
-          "price": 769.36,
+          "price": 766.86,
           "regime": "Bull",
           "position": 0.0
         },
         {
           "date": "2026-10-30",
-          "price": 755.72,
+          "price": 753.26,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-02",
-          "price": 752.1,
+          "price": 749.66,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-03",
-          "price": 754.35,
+          "price": 751.9,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-04",
-          "price": 766.81,
+          "price": 764.32,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-05",
-          "price": 733.0,
+          "price": 730.62,
           "regime": "Bear",
           "position": 1.0
         },
         {
           "date": "2026-11-06",
-          "price": 735.29,
+          "price": 732.9,
           "regime": "Bear",
           "position": 0.0
         },
         {
           "date": "2026-11-09",
-          "price": 752.69,
+          "price": 750.24,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-10",
-          "price": 749.92,
+          "price": 747.48,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-11",
-          "price": 759.81,
+          "price": 757.34,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-12",
-          "price": 757.12,
+          "price": 754.66,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-13",
-          "price": 754.37,
+          "price": 751.92,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-16",
-          "price": 739.95,
+          "price": 737.55,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-17",
-          "price": 732.44,
+          "price": 730.06,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-11-18",
-          "price": 730.2,
+          "price": 727.83,
           "regime": "Bear",
           "position": 0.0
         },
         {
           "date": "2026-11-19",
-          "price": 715.87,
+          "price": 713.54,
           "regime": "Bear",
           "position": 0.0
         },
         {
           "date": "2026-11-20",
-          "price": 689.81,
+          "price": 687.57,
           "regime": "Bear",
           "position": 0.952
         },
         {
           "date": "2026-11-23",
-          "price": 722.29,
+          "price": 719.94,
           "regime": "Bear",
           "position": 0.784
         },
         {
           "date": "2026-11-24",
-          "price": 718.78,
+          "price": 716.44,
           "regime": "Bear",
           "position": 0.788
         },
         {
           "date": "2026-11-25",
-          "price": 716.7,
+          "price": 714.37,
           "regime": "Bear",
           "position": 0.79
         },
         {
           "date": "2026-11-27",
-          "price": 728.32,
+          "price": 725.95,
           "regime": "Bear",
           "position": 0.0
         },
         {
           "date": "2026-11-30",
-          "price": 732.92,
+          "price": 730.54,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-12-01",
-          "price": 739.05,
+          "price": 736.65,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-12-02",
-          "price": 738.86,
+          "price": 736.46,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-12-03",
-          "price": 739.18,
+          "price": 736.78,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-12-04",
-          "price": 728.08,
+          "price": 725.71,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-12-07",
-          "price": 721.14,
+          "price": 718.8,
           "regime": "Sideways",
           "position": 0.0
         },
         {
           "date": "2026-12-08",
-          "price": 724.36,
+          "price": 722.01,
           "regime": "Sideways",
           "position": 0.943
         },
         {
           "date": "2026-12-09",
-          "price": 724.75,
+          "price": 722.39,
           "regime": "Sideways",
           "position": 0.943
         },
         {
           "date": "2026-12-10",
-          "price": 703.5,
+          "price": 701.21,
           "regime": "Bear",
           "position": 0.0
         },
         {
           "date": "2026-12-11",
-          "price": 705.29,
+          "price": 703.0,
           "regime": "Bear",
           "position": 0.0
         },
         {
           "date": "2026-12-14",
-          "price": 697.43,
+          "price": 695.16,
           "regime": "Bear",
           "position": 0.0
         },
         {
           "date": "2026-12-15",
-          "price": 688.57,
+          "price": 686.33,
           "regime": "Bear",
           "position": 0.91
         },
         {
           "date": "2026-12-16",
-          "price": 696.15,
+          "price": 693.89,
           "regime": "Bear",
           "position": 0.0
         },
         {
           "date": "2026-12-17",
-          "price": 719.14,
+          "price": 716.8,
           "regime": "Sideways",
           "position": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 727.39,
+          "regime": "Sideways",
+          "position": 0.83
         }
       ]
     },
     "QQQ": {
       "label": "Nasdaq-100 (QQQ)",
       "regime": "Crisis",
-      "regime_conf": 0.375,
-      "price": 667.39,
-      "change_1d": 0.0445,
-      "yhat_5d": -0.0053,
+      "regime_conf": 0.444,
+      "price": 677.9,
+      "change_1d": 0.0157,
+      "yhat_5d": 0.0009,
       "position": 0.0,
-      "prev_position": 0.597,
-      "vol_annual": 0.449,
-      "vol_cap": 0.557,
-      "advice": "SELL",
-      "advice_reason": "Crisis regime \u2014 forecast fell below the exit line; step to cash.",
-      "as_of": "2026-12-17",
+      "prev_position": 0.0,
+      "vol_annual": 0.443,
+      "vol_cap": 0.564,
+      "advice": "HOLD",
+      "advice_reason": "Crisis regime \u2014 signal (+0.09%) below the entry line; stay in cash.",
+      "as_of": "2026-12-18",
       "history": [
-        {
-          "date": "2026-06-30",
-          "price": 735.63,
-          "regime": "Crisis",
-          "position": 0.0
-        },
         {
           "date": "2026-07-01",
           "price": 724.42,
@@ -1473,30 +1467,30 @@
           "price": 667.39,
           "regime": "Crisis",
           "position": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 677.9,
+          "regime": "Crisis",
+          "position": 0.0
         }
       ]
     },
     "AAPL": {
       "label": "Apple",
-      "regime": "Bear",
-      "regime_conf": 0.677,
-      "price": 328.73,
-      "change_1d": 0.0066,
-      "yhat_5d": -0.0008,
-      "position": 0.0,
-      "prev_position": 1.0,
-      "vol_annual": 0.204,
+      "regime": "Sideways",
+      "regime_conf": 0.961,
+      "price": 337.76,
+      "change_1d": 0.0275,
+      "yhat_5d": 0.0018,
+      "position": 1.0,
+      "prev_position": 0.0,
+      "vol_annual": 0.23,
       "vol_cap": 1.0,
-      "advice": "SELL",
-      "advice_reason": "Bear regime \u2014 forecast fell below the exit line; step to cash.",
-      "as_of": "2026-12-17",
+      "advice": "BUY",
+      "advice_reason": "Sideways regime \u2014 5-day forecast (+0.18%) cleared the entry line; enter.",
+      "as_of": "2026-12-18",
       "history": [
-        {
-          "date": "2026-06-30",
-          "price": 288.89,
-          "regime": "Bear",
-          "position": 0.0
-        },
         {
           "date": "2026-07-01",
           "price": 293.9,
@@ -2210,30 +2204,30 @@
           "price": 328.73,
           "regime": "Bear",
           "position": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 337.76,
+          "regime": "Sideways",
+          "position": 1.0
         }
       ]
     },
     "NVDA": {
       "label": "NVIDIA",
-      "regime": "Bear",
-      "regime_conf": 0.873,
-      "price": 137.77,
-      "change_1d": 0.1175,
-      "yhat_5d": 0.0006,
+      "regime": "Crisis",
+      "regime_conf": 0.922,
+      "price": 141.22,
+      "change_1d": 0.025,
+      "yhat_5d": -0.0655,
       "position": 0.0,
       "prev_position": 0.0,
-      "vol_annual": 1.443,
+      "vol_annual": 1.441,
       "vol_cap": 0.173,
       "advice": "HOLD",
-      "advice_reason": "Bear regime \u2014 signal (+0.06%) below the entry line; stay in cash.",
-      "as_of": "2026-12-17",
+      "advice_reason": "Crisis regime \u2014 signal (-6.55%) below the entry line; stay in cash.",
+      "as_of": "2026-12-18",
       "history": [
-        {
-          "date": "2026-06-30",
-          "price": 199.55,
-          "regime": "Crisis",
-          "position": 0.596
-        },
         {
           "date": "2026-07-01",
           "price": 197.04,
@@ -2947,30 +2941,30 @@
           "price": 137.77,
           "regime": "Bear",
           "position": 0.0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 141.22,
+          "regime": "Crisis",
+          "position": 0.0
         }
       ]
     },
     "MSFT": {
       "label": "Microsoft",
       "regime": "Bear",
-      "regime_conf": 0.944,
-      "price": 439.2,
-      "change_1d": 0.04,
-      "yhat_5d": 0.0044,
-      "position": 0.673,
-      "prev_position": 0.755,
-      "vol_annual": 0.372,
-      "vol_cap": 0.673,
+      "regime_conf": 0.942,
+      "price": 452.15,
+      "change_1d": 0.0295,
+      "yhat_5d": 0.0001,
+      "position": 0.64,
+      "prev_position": 0.673,
+      "vol_annual": 0.391,
+      "vol_cap": 0.64,
       "advice": "SELL",
       "advice_reason": "Bear regime \u2014 rising volatility trims the position.",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "history": [
-        {
-          "date": "2026-06-30",
-          "price": 371.6,
-          "regime": "Bear",
-          "position": 0.648
-        },
         {
           "date": "2026-07-01",
           "price": 382.82,
@@ -3684,30 +3678,30 @@
           "price": 439.2,
           "regime": "Bear",
           "position": 0.673
+        },
+        {
+          "date": "2026-12-18",
+          "price": 452.15,
+          "regime": "Bear",
+          "position": 0.64
         }
       ]
     },
     "GOOGL": {
       "label": "Alphabet",
       "regime": "Crisis",
-      "regime_conf": 0.922,
-      "price": 279.92,
-      "change_1d": 0.0523,
-      "yhat_5d": 0.0086,
-      "position": 0.505,
-      "prev_position": 0.548,
-      "vol_annual": 0.495,
-      "vol_cap": 0.505,
-      "advice": "SELL",
-      "advice_reason": "Crisis regime \u2014 rising volatility trims the position.",
-      "as_of": "2026-12-17",
+      "regime_conf": 0.913,
+      "price": 282.49,
+      "change_1d": 0.0092,
+      "yhat_5d": 0.0016,
+      "position": 0.523,
+      "prev_position": 0.505,
+      "vol_annual": 0.478,
+      "vol_cap": 0.523,
+      "advice": "HOLD",
+      "advice_reason": "Crisis regime \u2014 forecast +0.16%; stay invested at target exposure.",
+      "as_of": "2026-12-18",
       "history": [
-        {
-          "date": "2026-06-30",
-          "price": 356.87,
-          "regime": "Sideways",
-          "position": 0.667
-        },
         {
           "date": "2026-07-01",
           "price": 360.7,
@@ -4421,6 +4415,12 @@
           "price": 279.92,
           "regime": "Crisis",
           "position": 0.505
+        },
+        {
+          "date": "2026-12-18",
+          "price": 282.49,
+          "regime": "Crisis",
+          "position": 0.523
         }
       ]
     }
