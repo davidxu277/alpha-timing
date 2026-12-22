@@ -2,7 +2,7 @@
 update_signals.py — daily inference for the live dashboard.
 
 Loads the trained stack (local gzip cache if present, otherwise retrains from the
-committed CSV), fetches live prices (Yahoo) + macro (FRED), runs the full pipeline
+committed CSV), fetches live prices (Yahoo) + macro (NY Fed, BLS, Treasury and VIX), runs the full pipeline
 independently for each of the six dashboard tickers, and writes docs/data/signals.json.
 
 The model is daily-close, so this is meant to run once per trading day (see the
@@ -20,7 +20,11 @@ import os
 import pickle
 import sys
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+
 from urllib.request import Request, urlopen
+
+import monthly
 
 import numpy as np
 import pandas as pd
@@ -85,10 +89,7 @@ def fetch_treasury() -> pd.DataFrame:
 
 
 def fetch_slow_macro() -> pd.DataFrame:
-    """Fed-funds and unemployment from the bundled CSV (the series the model trained on).
-
-    Both move at monthly-or-slower cadence, so carrying the last published value forward
-    is a faithful proxy — and keeps macro consistent with training, no third-party key."""
+    """Training-era baseline, used only before the first live monthly observation."""
     kg = pd.read_csv(DATA, parse_dates=["date"])
     g = kg[kg["ticker"] == "^GSPC"][["date", "fed_funds_rate", "unemployment_rate"]].dropna()
     return g.set_index("date").sort_index()
@@ -184,12 +185,46 @@ def signal_for(symbol: str, label: str, macro: pd.DataFrame, m: dict) -> dict:
     }
 
 
+def make_payload(previous, out, state):
+    if set(out) != set(TICKERS) or len({q["as_of"] for q in out.values()}) != 1:
+        raise ValueError("Incomplete or mixed trading sessions")
+    close = out["SPY"]["as_of"]
+    prior = previous["tickers"]["SPY"]["as_of"]
+    if close < prior or close > state["checked_on"]:
+        raise ValueError("Unexpected price date")
+    if close == prior:
+        return dict(previous, monthly=state)
+    if close < state["history"][0]["effective"]:
+        raise ValueError("No live inputs available for this new close")
+    # Keep the prior decisions even when the data vendor revises adjusted prices.
+    for symbol, quote in out.items():
+        past = {p["date"]: p for p in previous["tickers"][symbol]["history"]}
+        for point in quote["history"]:
+            old = past.get(point["date"])
+            if old:
+                point.update(position=old["position"], regime=old["regime"])
+        prev = quote["history"][-2]["position"]
+        if prev != quote["prev_position"]:
+            quote["prev_position"] = prev
+            quote["advice"], quote["advice_reason"] = advice_for(
+                quote["position"], prev, quote["regime"], quote["yhat_5d"])
+    return {
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "note": previous["note"],
+        "tickers": out,
+        "monthly": state,
+    }
+
+
 def main() -> None:
+    with open(OUT) as f:
+        previous = json.load(f)
+    now = datetime.now(ZoneInfo("America/New_York"))
+    state = monthly.refresh(previous.get("monthly"), now.date())
+    print("monthly inputs", state["history"][-1], "cached", state["cached"])
     m = load_models()
     macro = fetch_macro()
-    print(f"macro through {macro.index.max().date()} "
-          f"(fed funds {macro['fed_funds_rate'].iloc[-1]:.2f}, "
-          f"10y {macro['10y_treasury'].iloc[-1]:.2f}, vix {macro['vix'].iloc[-1]:.1f})")
+    monthly.apply_monthly(macro, state)
 
     out = {}
     for symbol, label in TICKERS.items():
@@ -201,17 +236,14 @@ def main() -> None:
         except Exception as e:  # keep the board alive if one symbol fails
             print(f"  {symbol:<5} FAILED: {e}")
 
-    if not out:
-        raise SystemExit("no signals produced — aborting write")
-
-    payload = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "note": "Signals update once per trading day; the model is daily-close. Research only — not investment advice.",
-        "tickers": out,
-    }
+    if now.hour < 16 and any(q["as_of"] >= str(now.date()) for q in out.values()):
+        raise ValueError("Cannot publish an unfinished session")
+    payload = make_payload(previous, out, state)
+    close = payload["tickers"]["SPY"]["as_of"]
+    print("macro used for", close, macro.loc[close].to_dict())
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
-        json.dump(payload, f, indent=2)
+        json.dump(payload, f, indent=2, allow_nan=False)
     print(f"\nwrote {OUT} ({len(out)} tickers)")
 
 
