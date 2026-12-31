@@ -1,28 +1,22 @@
 {
-  "updated_at": "2026-12-30 02:55 UTC",
+  "updated_at": "2026-12-31 02:56 UTC",
   "note": "Signals update once per trading day; the model is daily-close. Research only \u2014 not investment advice.",
   "tickers": {
     "SPY": {
       "label": "S&P 500 (SPY)",
       "regime": "Sideways",
-      "regime_conf": 0.737,
-      "price": 736.27,
-      "change_1d": -0.0031,
-      "yhat_5d": 0.0012,
+      "regime_conf": 0.834,
+      "price": 729.61,
+      "change_1d": -0.009,
+      "yhat_5d": 0.0008,
       "position": 1.0,
       "prev_position": 1.0,
       "vol_annual": 0.205,
       "vol_cap": 1.0,
       "advice": "HOLD",
-      "advice_reason": "Sideways regime \u2014 forecast +0.12%; stay invested at target exposure.",
-      "as_of": "2026-12-29",
+      "advice_reason": "Sideways regime \u2014 forecast +0.08%; stay invested at target exposure.",
+      "as_of": "2026-12-30",
       "history": [
-        {
-          "date": "2026-07-10",
-          "price": 750.63,
-          "regime": "Bull",
-          "position": 1.0
-        },
         {
           "date": "2026-07-13",
           "price": 744.89,
@@ -736,30 +730,30 @@
           "price": 736.27,
           "regime": "Sideways",
           "position": 1.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 729.61,
+          "regime": "Sideways",
+          "position": 1.0
         }
       ]
     },
     "QQQ": {
       "label": "Nasdaq-100 (QQQ)",
       "regime": "Sideways",
-      "regime_conf": 0.566,
-      "price": 674.72,
-      "change_1d": -0.0058,
-      "yhat_5d": 0.0033,
-      "position": 0.893,
-      "prev_position": 0.891,
-      "vol_annual": 0.28,
-      "vol_cap": 0.893,
+      "regime_conf": 0.474,
+      "price": 669.63,
+      "change_1d": -0.0075,
+      "yhat_5d": 0.003,
+      "position": 0.91,
+      "prev_position": 0.893,
+      "vol_annual": 0.275,
+      "vol_cap": 0.91,
       "advice": "HOLD",
-      "advice_reason": "Sideways regime \u2014 forecast +0.33%; stay invested at target exposure.",
-      "as_of": "2026-12-29",
+      "advice_reason": "Sideways regime \u2014 forecast +0.30%; stay invested at target exposure.",
+      "as_of": "2026-12-30",
       "history": [
-        {
-          "date": "2026-07-10",
-          "price": 723.49,
-          "regime": "Bull",
-          "position": 0.0
-        },
         {
           "date": "2026-07-13",
           "price": 709.76,
@@ -1473,30 +1467,30 @@
           "price": 674.72,
           "regime": "Sideways",
           "position": 0.893
+        },
+        {
+          "date": "2026-12-30",
+          "price": 669.63,
+          "regime": "Sideways",
+          "position": 0.91
         }
       ]
     },
     "AAPL": {
       "label": "Apple",
       "regime": "Sideways",
-      "regime_conf": 0.968,
-      "price": 343.4,
-      "change_1d": -0.001,
-      "yhat_5d": -0.0002,
+      "regime_conf": 0.984,
+      "price": 339.98,
+      "change_1d": -0.01,
+      "yhat_5d": 0.0007,
       "position": 1.0,
       "prev_position": 1.0,
-      "vol_annual": 0.203,
+      "vol_annual": 0.204,
       "vol_cap": 1.0,
       "advice": "HOLD",
-      "advice_reason": "Sideways regime \u2014 forecast -0.02%; stay invested at target exposure.",
-      "as_of": "2026-12-29",
+      "advice_reason": "Sideways regime \u2014 forecast +0.07%; stay invested at target exposure.",
+      "as_of": "2026-12-30",
       "history": [
-        {
-          "date": "2026-07-10",
-          "price": 314.81,
-          "regime": "Bull",
-          "position": 0.711
-        },
         {
           "date": "2026-07-13",
           "price": 316.8,
@@ -2210,30 +2204,30 @@
           "price": 343.4,
           "regime": "Sideways",
           "position": 1.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 339.98,
+          "regime": "Sideways",
+          "position": 1.0
         }
       ]
     },
     "NVDA": {
       "label": "NVIDIA",
       "regime": "Bear",
-      "regime_conf": 0.815,
-      "price": 140.11,
-      "change_1d": -0.0123,
-      "yhat_5d": -0.0091,
+      "regime_conf": 0.859,
+      "price": 136.67,
+      "change_1d": -0.0246,
+      "yhat_5d": -0.0079,
       "position": 0.0,
       "prev_position": 0.0,
-      "vol_annual": 0.698,
-      "vol_cap": 0.358,
+      "vol_annual": 0.692,
+      "vol_cap": 0.361,
       "advice": "HOLD",
-      "advice_reason": "Bear regime \u2014 signal (-0.91%) below the entry line; stay in cash.",
-      "as_of": "2026-12-29",
+      "advice_reason": "Bear regime \u2014 signal (-0.79%) below the entry line; stay in cash.",
+      "as_of": "2026-12-30",
       "history": [
-        {
-          "date": "2026-07-10",
-          "price": 210.39,
-          "regime": "Bull",
-          "position": 0.692
-        },
         {
           "date": "2026-07-13",
           "price": 202.98,
@@ -2947,30 +2941,30 @@
           "price": 140.11,
           "regime": "Bear",
           "position": 0.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 136.67,
+          "regime": "Bear",
+          "position": 0.0
         }
       ]
     },
     "MSFT": {
       "label": "Microsoft",
-      "regime": "Bear",
-      "regime_conf": 0.768,
-      "price": 461.84,
-      "change_1d": -0.0041,
-      "yhat_5d": -0.0012,
-      "position": 0.0,
+      "regime": "Sideways",
+      "regime_conf": 0.824,
+      "price": 462.17,
+      "change_1d": 0.0007,
+      "yhat_5d": 0.0017,
+      "position": 0.674,
       "prev_position": 0.0,
-      "vol_annual": 0.38,
-      "vol_cap": 0.658,
-      "advice": "HOLD",
-      "advice_reason": "Bear regime \u2014 signal (-0.12%) below the entry line; stay in cash.",
-      "as_of": "2026-12-29",
+      "vol_annual": 0.371,
+      "vol_cap": 0.674,
+      "advice": "BUY",
+      "advice_reason": "Sideways regime \u2014 5-day forecast (+0.17%) cleared the entry line; enter.",
+      "as_of": "2026-12-30",
       "history": [
-        {
-          "date": "2026-07-10",
-          "price": 383.64,
-          "regime": "Bear",
-          "position": 0.668
-        },
         {
           "date": "2026-07-13",
           "price": 389.5,
@@ -3684,30 +3678,30 @@
           "price": 461.84,
           "regime": "Bear",
           "position": 0.0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 462.17,
+          "regime": "Sideways",
+          "position": 0.674
         }
       ]
     },
     "GOOGL": {
       "label": "Alphabet",
       "regime": "Bear",
-      "regime_conf": 0.879,
-      "price": 285.55,
-      "change_1d": -0.0159,
+      "regime_conf": 0.957,
+      "price": 282.05,
+      "change_1d": -0.0123,
       "yhat_5d": 0.0038,
-      "position": 0.779,
-      "prev_position": 0.607,
-      "vol_annual": 0.321,
-      "vol_cap": 0.779,
-      "advice": "BUY",
-      "advice_reason": "Bear regime \u2014 falling volatility lets the position size up.",
-      "as_of": "2026-12-29",
+      "position": 0.791,
+      "prev_position": 0.779,
+      "vol_annual": 0.316,
+      "vol_cap": 0.791,
+      "advice": "HOLD",
+      "advice_reason": "Bear regime \u2014 forecast +0.38%; stay invested at target exposure.",
+      "as_of": "2026-12-30",
       "history": [
-        {
-          "date": "2026-07-10",
-          "price": 356.68,
-          "regime": "Sideways",
-          "position": 0.0
-        },
         {
           "date": "2026-07-13",
           "price": 352.01,
@@ -4421,6 +4415,12 @@
           "price": 285.55,
           "regime": "Bear",
           "position": 0.779
+        },
+        {
+          "date": "2026-12-30",
+          "price": 282.05,
+          "regime": "Bear",
+          "position": 0.791
         }
       ]
     }
